@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MIDISketch — 曲を聴きながら片手でドラムを採譜する iPhone アプリ</title>
+  <meta name="description" content="MIDISketch は、曲を聴きながら iPhone 片手でドラムを叩いて採譜し、Logic Pro などの DAW 用 Standard MIDI File（.mid）として書き出せる無料のアプリです。">
+  <meta name="theme-color" content="#2a2d3a">
+  <link rel="icon" type="image/png" href="./images/icon.png">
+  <link rel="canonical" href="https://midisketch.amamamam.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MIDISketch">
+  <meta property="og:title" content="MIDISketch — 曲を聴きながら片手でドラムを採譜する iPhone アプリ">
+  <meta property="og:description" content="曲を聴きながら iPhone 片手でドラムを叩いて採譜し、Logic Pro などの DAW 用 .mid ファイルとして書き出せる無料アプリ。">
+  <meta property="og:url" content="https://midisketch.amamamam.com/">
+  <meta property="og:image" content="https://midisketch.amamamam.com/images/icon.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MIDISketch — 曲を聴きながら片手でドラムを採譜する iPhone アプリ">
+  <meta name="twitter:description" content="曲を聴きながら iPhone 片手でドラムを叩いて採譜し、Logic Pro などの DAW 用 .mid ファイルとして書き出せる無料アプリ。">
+  <meta name="twitter:image" content="https://midisketch.amamamam.com/images/icon.png">
+  <link rel="stylesheet" href="./site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MIDISketch",
+    "url": "https://midisketch.amamamam.com/",
+    "inLanguage": "ja",
+    "description": "曲を聴きながら iPhone 片手でドラムを叩いて採譜し、Logic Pro などの DAW 用 Standard MIDI File（.mid）として書き出せる無料のアプリです。",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "iOS 17.0 or later",
+    "image": "https://midisketch.amamamam.com/images/icon.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "amam",
+      "url": "https://amamamam.com/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "ja",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Bluetooth イヤホンでタイミングがずれる・叩く音が遅れて聞こえる",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bluetooth（A2DP）は iOS の仕組み上 200ms 前後の音声遅延が発生します。Bluetooth 接続時は自動で「叩く瞬間のドラム音だけ無音＋振動」になり、上部バナーの「調整」画面で耳に聞こえるクリックに合わせてタップするとイヤホン固有の遅延を保存できます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apple Music の曲名が表示されない・曲と連動しない",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iPhone の「設定」>「アプリ」>「MIDISketch」>「メディアと Apple Music」をオンにしてください。DRM（コピー防止）がかかっているストリーミング曲はローカル音声ファイルとして読み込めないため、Apple Music 連携モードまたは YouTube 連携モードをご利用ください。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Logic Pro / Addictive Drums 2 に .mid を取り込む方法",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "プレイ画面の「書き出し」を開き、MIDI マップ（General MIDI または Addictive Drums 2）を選んで .mid を書き出し、AirDrop や「ファイル」アプリで Mac へ送って DAW にドロップします。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "YouTube アプリから直接 MIDISketch へ動画を送れますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "はい。YouTube アプリで動画を開き、「共有」>「その他」>「MIDISketch」を選ぶと、動画 URL と開始位置をそのまま取り込んで新しいスケッチを開けます。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <img src="./images/icon.png" width="28" height="28" alt="">
+        <span class="name">MIDISketch</span>
+      </a>
+      <nav aria-label="サイトナビゲーション">
+        <a href="./" aria-current="page">トップ</a>
+        <a href="./support/">サポート・使い方</a>
+        <a href="./privacy/">プライバシーポリシー</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="mark">
+        <img src="./images/icon.png" width="96" height="96" alt="MIDISketch アプリアイコン">
+        <h1>MIDISketch</h1>
+      </div>
+      <p class="catch"><span>曲を聴きながら</span><span>片手でドラムをスケッチ、</span><span>そのまま DAW 用 MIDI へ</span></p>
+      <p class="tag">思いついた瞬間や移動中に iPhone の画面を片手でタップしてドラムフレーズを記録し、Logic Pro などの DAW やドラム音源ですぐ使える Standard MIDI File（<code>.mid</code>）に書き出せる無料のドラム採譜アプリです。</p>
+      <div class="actions">
+        <a class="btn accent" href="./support/">サポート・使い方を見る</a>
+        <a class="btn" href="./privacy/">プライバシーポリシー</a>
+      </div>
+      <p class="note">無料 · iPhone 専用（iOS 17 以降）</p>
+    </section>
+
+    <nav class="ruler" aria-label="ページ内目次">
+      <a href="#for"><span class="n">1</span><span class="t">おすすめ</span></a>
+      <a href="#features"><span class="n">2</span><span class="t">特長</span></a>
+      <a href="#steps"><span class="n">3</span><span class="t">使い方</span></a>
+      <a href="#req"><span class="n">4</span><span class="t">動作環境</span></a>
+      <a href="#faq"><span class="n">5</span><span class="t">FAQ</span></a>
+      <a href="#contact"><span class="n">6</span><span class="t">問い合わせ</span></a>
+    </nav>
+
+    <div class="track" id="for">
+      <div class="thead"><span class="dot"></span><b>Track 1 — こんな方におすすめ</b><span>For you</span></div>
+      <div class="lane">
+        <ul class="req">
+          <li>耳コピや移動中に思いついたドラムフレーズをその場でメモしたい方</li>
+          <li>Apple Music や YouTube の曲に合わせてドラムパターンを採譜したい方</li>
+          <li>録音したフレーズを Logic Pro や Addictive Drums 2 へそのまま持ち込みたい方</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="track" id="features">
+      <div class="thead"><span class="dot"></span><b>Track 2 — 特長</b><span>Features</span></div>
+      <div class="lane">
+        <div class="region">
+          <b>3通りの曲ソースに対応</b>
+          <p>端末内の音楽ファイル、Apple Music 連携、YouTube 埋め込み再生に合わせて採譜できます。曲なしのドラム単体での録音にも対応しています。</p>
+        </div>
+        <div class="region o">
+          <b>片手操作に最適化した録音</b>
+          <p>よく使うパーツを手元に配置でき、重ね録り（オーバーダブ）やスロー再生（0.25x〜）、A-B ループを使って細かいフィルも追い込めます。</p>
+        </div>
+        <div class="region">
+          <b>タイムライン編集 ＆ クオンタイズ</b>
+          <p>録音後の打点の追加・移動・削除・トリム・区間差し替え（パンチイン）に対応。グリッドに合わせたタイミング補正もできます。</p>
+        </div>
+        <div class="region o">
+          <b>Bluetooth 遅れ補正 ＆ 無音・振動モード</b>
+          <p>Bluetooth 接続時は叩く瞬間の発音を自動で無音＋振動に切り替え、遅延に惑わされず録音できます。デバイス別のタイミング調整値も端末に保存されます。</p>
+        </div>
+        <div class="region">
+          <b>DAW へそのまま持ち込める MIDI 書き出し</b>
+          <p>General MIDI / Addictive Drums 2 の配列切替、セクション別のマルチトラック書き出し、AirDrop・ファイル共有に対応しています。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="steps">
+      <div class="thead"><span class="dot"></span><b>Track 3 — かんたんな使い方</b><span>4 Steps</span></div>
+      <div class="lane">
+        <ol class="steps">
+          <li><div><p><b>スケッチを作成して曲を選ぶ。</b>新規スケッチを作成し、端末内の音声ファイル・Apple Music・YouTube URL のいずれかを紐づけます（ドラム単体でも録音できます）。</p></div></li>
+          <li><div><p><b>片手パッドで録音する。</b>録音ボタンを押して曲に合わせてパッドをタップします。A-B ループやスロー再生で重ね録りもできます。</p></div></li>
+          <li><div><p><b>タイムライン編集で整える。</b>「編集」から打点の追加・削除・タイミング微調整・クオンタイズを行います。</p></div></li>
+          <li><div><p><b>MIDI（<code>.mid</code>）を書き出して DAW へ送る。</b>「書き出し」からノート配列（General MIDI / Addictive Drums 2）やセクション別設定を選び、AirDrop や「ファイル」アプリで Mac へ送ります。</p></div></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="track" id="req">
+      <div class="thead"><span class="dot"></span><b>Track 4 — 動作環境</b><span>Requirements</span></div>
+      <div class="lane">
+        <ul class="req">
+          <li>iPhone（iOS 17.0 以降）</li>
+          <li>無料（アカウント登録・広告・解析トラッカーなし）</li>
+          <li>詳細は <a href="./support/">サポート・使い方</a> および <a href="./privacy/">プライバシーポリシー</a> をご覧ください</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="track" id="faq">
+      <div class="thead"><span class="dot"></span><b>Track 5 — よくある質問</b><span>FAQ</span></div>
+      <div class="lane faq">
+        <div class="region s">
+          <b>Bluetooth イヤホンでタイミングがずれる・叩く音が遅れて聞こえる</b>
+          <p>Bluetooth（A2DP）は iOS の仕組み上 200ms 前後の音声遅延が発生します。Bluetooth 接続時は自動で「無音＋振動」になり、上部バナーの「調整」画面でクリック音だけに合わせて 8 回タップするとお使いのイヤホン固有の遅延を保存できます。</p>
+        </div>
+        <div class="region s">
+          <b>Apple Music の曲名が表示されない・曲と連動しない</b>
+          <p>iPhone の「設定」&gt;「アプリ」&gt;「MIDISketch」&gt;「メディアと Apple Music」をオンにしてください。DRM 保護のあるストリーミング曲はローカルファイルとして読み込めないため、Apple Music 連携モードまたは YouTube 連携モードをご利用ください。</p>
+        </div>
+        <div class="region s">
+          <b>Logic Pro / Addictive Drums 2 に .mid を取り込む方法</b>
+          <p>「書き出し」で <code>General MIDI</code> または <code>Addictive Drums 2</code> を選んで <code>.mid</code> を書き出し、AirDrop や「ファイル」アプリ経由で DAW のトラックへドロップしてください。</p>
+        </div>
+        <div class="region s">
+          <b>YouTube アプリから直接 MIDISketch へ動画を送れますか？</b>
+          <p>はい。YouTube アプリの「共有」&gt;「その他」&gt;「MIDISketch」から、動画 URL と開始位置を取り込んで新しいスケッチを開けます。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="contact">
+      <div class="thead"><span class="dot"></span><b>Track 6 — お問い合わせ・規約</b><span>Contact</span></div>
+      <div class="lane">
+        <div class="region s">
+          <b>お問い合わせ窓口</b>
+          <p>不具合の報告やご要望は <a href="./support/#contact">サポートページ</a> または <a href="https://docs.google.com/forms/d/e/1FAIpQLSddIDfI1g1bj4nJwk4rCno8bSYkG863EicM-f1XgJ037yroiQ/viewform" target="_blank" rel="noopener noreferrer">問い合わせフォーム</a> からお送りください。</p>
+        </div>
+        <p class="tm"><b>商標について。</b>Apple、iPhone、Apple Music、Logic Pro および AirDrop は Apple Inc. の、YouTube は Google LLC の、Addictive Drums は XLN Audio AB の商標または登録商標です。MIDISketch はこれらの企業と提携しておらず、承認も受けていません。</p>
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 amam</span>
+      <a href="./support/">サポート・使い方</a>
+      <a href="./privacy/">プライバシーポリシー</a>
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 利用規約</a>
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>
+    </footer>
+  </div>
+</body>
+</html>
