@@ -29,37 +29,71 @@
         <img src="../images/icon.png" width="72" height="72" alt="MIDISketch アプリアイコン">
         <h1>MIDISketch プライバシーポリシー</h1>
       </div>
-      <p class="note">制定日：2026年12月13日</p>
-      <p class="tag">MIDISketch（以下「本アプリ」）は、ドラムのフレーズを記録・練習するためのアプリです。本アプリでの情報の扱いを以下のとおり定めます。</p>
+      <p class="note">最終更新日：2026年12月22日</p>
+      <p class="tag">MIDISketch（以下「本アプリ」）は、ドラムのフレーズを記録・練習し、MIDI ファイルとして書き出すためのアプリです。本アプリでの情報の扱いを以下のとおり定めます。</p>
     </section>
 
     <div class="track" id="collected">
       <div class="thead"><span class="dot"></span><b>開発者が集める情報</b><span>Policy</span></div>
       <div class="lane">
         <div class="region s">
-          <p>本アプリの開発者は、利用者の個人情報を集めません。</p>
+          <p>本アプリの開発者は、本アプリを通じて利用者の個人情報を集めません。</p>
           <ul>
             <li>アカウント登録はありません。</li>
-            <li>利用状況の解析ツールや広告は使っていません。</li>
-            <li>本アプリから開発者のサーバーへ情報を送ることはありません。</li>
+            <li>今のバージョンでは、利用状況の解析ツールや広告は使っていません。</li>
+            <li>利用者の情報が、本アプリから開発者へ自動で送られることはありません。</li>
           </ul>
+          <p>お問い合わせフォーム（Google フォーム）から送っていただいた内容（種別・内容・お使いの環境）は、不具合の調査と本アプリの改善のために使います。名前やメールアドレスはお聞きしていません。内容の欄には、名前や連絡先など、個人を特定できる情報を書かないようお願いします。もし書かれていた場合も、不具合の調査と本アプリの改善以外には使いません。フォームで Google が扱う情報には <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>が適用されます。</p>
         </div>
       </div>
     </div>
 
     <div class="track" id="local">
-      <div class="thead"><span class="dot"></span><b>端末の中だけに保存する情報</b><span>Local only</span></div>
+      <div class="thead"><span class="dot"></span><b>端末の中に保存する情報</b><span>On device</span></div>
       <div class="lane">
         <div class="region s">
-          <p>本アプリは、次の情報を利用者の端末の中だけに保存します。開発者を含め、外部へは送りません。</p>
+          <p>本アプリは、次の情報を利用者の端末の中に保存します。開発者へは送られません。</p>
           <ul>
-            <li>作成したスケッチ（演奏の記録、セクション、タイトル）</li>
-            <li>読み込んだ音声ファイルのコピー</li>
-            <li>紐づけた YouTube 動画の URL</li>
-            <li>紐づけた Apple Music の曲の曲名・アーティスト名・曲の識別番号・再生位置</li>
+            <li>作成したスケッチ（演奏の記録、セクション、タイトル、テンポ、作成日など）</li>
+            <li>読み込んだ音声ファイルのコピー（元のファイルを移動・削除しても再生できるようにするため）</li>
+            <li>紐づけた YouTube 動画の URL・タイトル・再生位置</li>
+            <li>紐づけた Apple Music の曲の曲名・アーティスト名・曲の ID・再生位置</li>
             <li>設定（パッドの配置、タイミング調整の値、再生速度の測定結果など）</li>
           </ul>
           <p>これらは本アプリを削除すると消えます。ただし、iOS の端末バックアップ（iCloud バックアップなど）を使っている場合は、バックアップに含まれることがあります。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="streaming">
+      <div class="thead"><span class="dot"></span><b>ストリーミング再生</b><span>Streaming</span></div>
+      <div class="lane">
+        <div class="region s">
+          <p>YouTube の動画と Apple Music の曲は、それぞれのサービスのストリーミングで再生します。ストリーミング再生には通信量がかかります。</p>
+          <ul>
+            <li>YouTube：動画の ID、再生位置、本アプリの ID と、再生・停止などの操作が YouTube に伝わります。</li>
+            <li>Apple Music：曲の ID を iOS の API（MediaPlayer）に渡して再生します。</li>
+          </ul>
+          <p>演奏の記録、スケッチのタイトル、読み込んだ音声ファイルは、YouTube や Apple Music には送られません。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="midi-export">
+      <div class="thead"><span class="dot"></span><b>MIDI ファイルの書き出しと共有</b><span>Export</span></div>
+      <div class="lane">
+        <div class="region s">
+          <p>演奏の記録は、MIDI 1.0 の標準規格である SMF（Standard MIDI File）フォーマット 1 に沿った MIDI ファイル（.mid）として書き出します。ファイルには、スケッチのタイトルと、設定によってセクション名も入ります。音声は入りません。</p>
+          <p>ファイルは、利用者が共有の操作をしたときにだけ、選んだ相手やアプリへ渡されます。渡したあとのファイルの扱いに開発者は関われないため、責任を負いかねます。共有する前に、相手とファイルの中身をご確認ください。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="track" id="motion">
+      <div class="thead"><span class="dot"></span><b>加速度センサーの利用</b><span>Motion</span></div>
+      <div class="lane">
+        <div class="region s">
+          <p>設定の「強弱」で「叩く強さ」を選んでいるときに、パッドを叩いた強さを音の強さに反映するため、端末の加速度センサーを使います。センサーの値はその場の計算にだけ使い、保存も送信もされません。</p>
         </div>
       </div>
     </div>
@@ -70,8 +104,9 @@
         <div class="region s">
           <p>許可していただいた場合に限り、次の目的でだけ使います。</p>
           <ul>
-            <li>ミュージックアプリで開いている曲の曲名と再生位置を読み取り、スケッチに記録するため</li>
-            <li>ミュージックライブラリにある曲を、本アプリに読み込むため（コピー防止がかかっていない、端末内の曲に限ります）</li>
+            <li>ミュージックアプリで開いている曲の情報（曲名・アーティスト名・ID・再生位置）を読み取り、スケッチに記録するため</li>
+            <li>ミュージックアプリの曲を、本アプリの操作に合わせて再生・停止したり、曲の最初に戻したりするため</li>
+            <li>ミュージックライブラリにある曲を、本アプリに読み込むため（DRM（コピー防止）がかかっていない、端末内の曲に限ります）</li>
             <li>記録した Apple Music の曲を、本アプリの中で再生するため</li>
           </ul>
           <p>Apple Music の曲の再生は Apple のサービスによって行われ、<a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple のプライバシーポリシー</a>が適用されます。</p>
@@ -87,7 +122,7 @@
           <ul>
             <li>YouTube の動画を再生すると、<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 利用規約</a>に同意したものとみなされます。</li>
             <li>動画の再生中、Google が Cookie などを通じて情報を集めることがあります。その扱いには <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>が適用されます。</li>
-            <li>本アプリが YouTube から受け取った情報を、開発者が保存・利用することはありません。</li>
+            <li>本アプリが YouTube から受け取る動画のタイトルなどは、端末の中で表示と再生にだけ使います。開発者が受け取ることはありません。</li>
           </ul>
         </div>
       </div>
@@ -98,15 +133,15 @@
       <div class="lane">
         <div class="region s">
           <b>第三者への提供</b>
-          <p>開発者は情報を集めていないため、第三者へ提供することもありません。</p>
+          <p>本アプリの中の情報は開発者が受け取っていないため、第三者へ提供することはありません。お問い合わせフォームで受け取った内容も、法令に基づく場合を除き、第三者へ提供しません。</p>
         </div>
         <div class="region s">
           <b>このポリシーの変更</b>
-          <p>内容を変える場合は、このページで新しい内容をお知らせします。</p>
+          <p>解析ツールや広告を入れるときなど、情報の扱いが変わる場合は、本アプリと Web サイトのプライバシーポリシーを更新し、最終更新日を改めます。</p>
         </div>
         <div class="region s">
           <b>お問い合わせ</b>
-          <p>App Store の本アプリのページに記載しているサポート窓口までご連絡ください。</p>
+          <p><a href="../support/">サポート・使い方</a>のページにあるお問い合わせフォームからご連絡ください。</p>
         </div>
       </div>
     </div>
