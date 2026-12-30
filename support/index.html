@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>サポート・使い方 | MIDISketch</title>
   <meta name="description" content="MIDISketch の使い方、Bluetooth 遅延調整、Apple Music・YouTube 連携、DAW への MIDI 書き出し方法とお問い合わせ窓口です。">
-  <meta name="theme-color" content="#2a2d3a">
+  <meta name="theme-color" content="#000303">
   <link rel="icon" type="image/png" href="../images/icon.png">
   <link rel="canonical" href="https://midisketch.amamamam.com/support/">
   <link rel="stylesheet" href="../site.css">
@@ -21,13 +21,14 @@
         <a href="../">トップ</a>
         <a href="./" aria-current="page">サポート・使い方</a>
         <a href="../privacy/">プライバシーポリシー</a>
+        <a href="../terms/">利用規約</a>
       </nav>
     </header>
 
     <section class="hero" id="top">
       <div class="mark">
         <img src="../images/icon.png" width="72" height="72" alt="MIDISketch アプリアイコン">
-        <h1>サポート・使い方</h1>
+        <h1><span>サポート・</span><span>使い方</span></h1>
       </div>
       <p class="tag">対象：iPhone（iOS 17 以降）。MIDISketch は、曲を聴きながら片手でドラムを叩いて採譜し、Logic Pro などの DAW でそのまま使える Standard MIDI File（<code>.mid</code>）を書き出せるアプリです。</p>
     </section>
@@ -42,10 +43,10 @@
       <div class="thead"><span class="dot"></span><b>Track 1 — かんたんな使い方</b><span>4 Steps</span></div>
       <div class="lane">
         <ol class="steps">
-          <li><div><p><b>スケッチを作成して曲を選ぶ。</b>新規スケッチを作成し、端末内の音声ファイル・Apple Music・YouTube URL のいずれかを紐づけます（曲なしのドラム単体でも録音できます）。</p></div></li>
-          <li><div><p><b>片手パッドで録音する。</b>パッドの上で指を上にスワイプすると録音が始まります。曲に合わせてパッドをタップし、指を下にスワイプすると止まります。もう一度下にスワイプすると再生できます。A-B ループやスロー再生（0.25x〜）を使って重ね録り（上書き／差し替え）もできます。</p></div></li>
-          <li><div><p><b>タイムライン編集で整える。</b>「編集」から打点の追加・削除・タイミング微調整・クオンタイズを行います。</p></div></li>
-          <li><div><p><b>MIDI（<code>.mid</code>）を書き出して DAW へ送る。</b>「書き出し」からノート配列（GM / AD2 / EZdrummer 3・SD3 / SSD5 / GGD Invasion）やセクション別トラック・マーカー設定を選び、AirDrop や「ファイル」アプリで DAW へ送ります。</p></div></li>
+          <li><div><p><b>スケッチを作成する</b></p><p class="sub">曲（iPhone の中の曲・Apple Music・YouTube）を選びます。曲なしでも始められます。</p></div></li>
+          <li><div><p><b>録音する</b></p><p class="sub">パッドの上で、上にスワイプすると録音が始まり、下にスワイプすると止まります。もう一度下にスワイプすると再生できます。</p></div></li>
+          <li><div><p><b>整える</b></p><p class="sub">「編集」で、打点を足す・動かす・消すことができます。</p></div></li>
+          <li><div><p><b>共有する</b></p><p class="sub">右上のメニューの「MIDI を書き出す」から、AirDrop や「ファイル」アプリで送ります。</p></div></li>
         </ol>
       </div>
     </div>
@@ -58,7 +59,7 @@
           <p>Bluetooth（A2DP）は iOS の仕組み上 200ms 前後の音声遅延が発生します。MIDISketch では次の仕組みでズレを抑えられます。</p>
           <ul>
             <li><b>無音・振動モード</b>：Bluetooth 接続時は自動で「叩く瞬間のドラム音だけ無音＋振動」になり、遅れて返る自分の音でリズムが崩れるのを防ぎます（録音後の再生時は通常どおり鳴ります）。</li>
-            <li><b>「調整」画面で遅れを計測</b>：上部バナーの「調整」を開き、画面は見ずに耳に聞こえるクリック音だけに合わせて 16 回タップすると、お使いのイヤホン固有の遅延を端末に保存できます。</li>
+            <li><b>イヤホンの遅れを測る</b>：プレイ画面の上にある青いメトロノームのボタンを押し、画面は見ずに、耳に聞こえるクリックに合わせて 16 回タップすると、イヤホンの遅れを端末に保存できます。</li>
             <li><b>叩く音を聴きながら録りたい場合</b>：有線イヤホン（USB-C / Lightning 変換含む）または iPhone 本体スピーカーを使うと低遅延で発音しながら録音できます。</li>
           </ul>
         </div>
@@ -66,7 +67,7 @@
           <b>Apple Music の曲名が表示されない・曲と連動しない</b>
           <p>Apple Music 連携やミュージックライブラリの曲読み込みを使うには、「メディアと Apple Music」の許可が必要です。</p>
           <ol>
-            <li>iPhone の <b>「設定」アプリ &gt; アプリ &gt; MIDISketch &gt; メディアと Apple Music</b> をオンにしてください。</li>
+            <li>iPhone の<b>「設定」で MIDISketch を開き、「メディアと Apple Music」</b>をオンにしてください。</li>
             <li>Apple Music で曲を開いた状態で MIDISketch に戻ると、再生位置を記憶・同期できます。</li>
             <li>なお、DRM（コピー防止）がかかっているストリーミング曲はローカル音声ファイルとしてアプリ内に読み込むことはできません（Apple Music 連携モードまたは YouTube 連携モードをご利用ください）。</li>
           </ol>
@@ -74,14 +75,14 @@
         <div class="region s">
           <b>Logic Pro / ドラム音源に .mid を取り込む方法</b>
           <ol>
-            <li>プレイ画面の「書き出し」を開き、お使いの音源に合わせて <b>MIDI マップ</b>（<code>General MIDI</code> / <code>Addictive Drums 2</code> / <code>EZdrummer 3・SD3</code> / <code>SSD5</code> / <code>GGD Invasion</code>）を選択します。</li>
+            <li>プレイ画面の右上のメニューから<b>「MIDI を書き出す」</b>を開き、お使いの音源に合わせて<b>ノート番号</b>（<code>デフォルト</code> / <code>カスタム</code>）を選びます。</li>
             <li>セクションごとにトラックを分けたい場合は「セクションごとに別トラック」、DAW 上にセクション名マーカーを出したい場合は「セクションマーカーを埋め込む（DAW用）」をオンにします。</li>
             <li>「AirDrop / ファイルへ書き出す」を押し、AirDrop や「ファイル」アプリで Mac へ送信し、Logic Pro などの DAW のトラックへドロップします。</li>
           </ol>
         </div>
         <div class="region s">
           <b>YouTube アプリから直接 MIDISketch へ動画を送れますか？</b>
-          <p>はい。YouTube アプリで動画を開き、<b>「共有」&gt;「その他」&gt;「MIDISketch」</b> を選ぶと、動画 URL と開始位置（共有時点の秒数）をそのまま取り込んで新しいスケッチを開けます。</p>
+          <p>はい。YouTube アプリで動画を開き、<b>「共有」&gt;「その他」&gt;「MIDISketch」</b> を選ぶと、動画 URL と開始位置（共有時点の秒数）を預かります。そのあと MIDISketch を開くと、その動画の新しいスケッチができています。</p>
         </div>
       </div>
     </div>
@@ -89,7 +90,7 @@
     <div class="track" id="contact">
       <div class="thead"><span class="dot"></span><b>Track 3 — お問い合わせ</b><span>Contact</span></div>
       <div class="lane">
-        <p class="lead">不具合の報告やご要望は、ログイン不要でお問い合わせいただける下記の窓口までご連絡ください。</p>
+        <p class="lead">不具合の報告やご要望は、ログイン不要でお問い合わせいただける下記の窓口までご連絡ください（連絡先をお聞きしていないため、個別のご返信は行っていません）。</p>
         <p><a class="btn accent" href="https://docs.google.com/forms/d/e/1FAIpQLSddIDfI1g1bj4nJwk4rCno8bSYkG863EicM-f1XgJ037yroiQ/viewform" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a></p>
         <p class="note">※ お使いの iPhone 機種・iOS バージョン・使用イヤホン（スピーカー / 有線 / Bluetooth 製品名）・再現手順をあわせてお知らせいただくと調査がスムーズです。</p>
       </div>
@@ -99,6 +100,7 @@
       <span>© 2026 amam</span>
       <a href="../">トップ</a>
       <a href="../privacy/">プライバシーポリシー</a>
+      <a href="../terms/">利用規約</a>
       <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 利用規約</a>
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>
     </footer>
